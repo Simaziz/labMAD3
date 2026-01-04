@@ -1,0 +1,37 @@
+name: lap3
+description: "A new Flutter project for Recipe Finder App."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  cupertino_icons: ^1.0.8
+
+  # State Management requirement
+  flutter_riverpod: ^2.5.1
+
+  # For API calls and Asynchronous Operations
+  http: ^1.1.0
+
+  # For saving favorites locally
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  # Included for Material Design icons [cite: 12, 32]
+  uses-material-design: true
+
+  # If you have local images for onboarding[cite: 25], uncomment the following:
+  # assets:
+  #   - assets/images/
